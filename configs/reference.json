@@ -1,0 +1,29 @@
+{
+  "base_seed": 2026,
+  "seeds": [13, 37, 71],
+  "vocab_size": 768,
+  "context": 80,
+  "width": 64,
+  "layers": 2,
+  "heads": 4,
+  "batch_size": 16,
+  "pretrain_steps": 420,
+  "pretrain_lr": 0.001,
+  "pretrain_eval_every": 30,
+  "sft_steps": 160,
+  "sft_lr": 0.002,
+  "sft_eval_every": 20,
+  "validation_batches": 6,
+  "noise_fraction": 0.25,
+  "threads": 3,
+  "arms": [
+    {"name": "full_clean", "rank": 0, "data": "clean", "pretrained": true},
+    {"name": "scratch_full", "rank": 0, "data": "clean", "pretrained": false},
+    {"name": "lora2_clean", "rank": 2, "data": "clean", "pretrained": true},
+    {"name": "lora8_clean", "rank": 8, "data": "clean", "pretrained": true},
+    {"name": "lora16_clean", "rank": 16, "data": "clean", "pretrained": true},
+    {"name": "lora8_noise", "rank": 8, "data": "noise", "pretrained": true},
+    {"name": "lora8_duplicate", "rank": 8, "data": "duplicate", "pretrained": true},
+    {"name": "lora8_combined", "rank": 8, "data": "combined", "pretrained": true}
+  ]
+}

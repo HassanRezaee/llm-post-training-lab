@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-post-training-lab"
+version = "0.1.0"
+description = "Controlled language-model post-training experiments on technical API documentation"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2,<3", "numpy>=1.26,<3", "sentencepiece>=0.2,<0.3", "scikit-learn>=1.4,<2", "matplotlib>=3.8,<4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "pytest-cov>=5,<8"]
+prepare = ["scipy==1.17.0", "scikit-learn==1.8.0"]
+hf = ["transformers>=4.48,<5", "peft>=0.14,<1", "accelerate>=1.2,<2", "safetensors>=0.4"]
+quant = ["bitsandbytes>=0.45,<1"]
+
+[project.scripts]
+posttrain = "posttrain_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

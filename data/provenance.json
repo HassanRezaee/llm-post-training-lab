@@ -1,0 +1,25 @@
+{
+  "python": "3.13.5",
+  "scipy": "1.17.0",
+  "scikit-learn": "1.8.0",
+  "pretraining": {
+    "train": 336,
+    "validation": 59
+  },
+  "routing": {
+    "train": 264,
+    "validation": 61,
+    "test": 144
+  },
+  "pretraining_chars": {
+    "train": 1443023,
+    "validation": 301347
+  },
+  "sha256": {
+    "pretrain_train.jsonl": "c13edc93a225a04b176bf96a784a8a6a16271ee9eb49c7f8d52d6c8f25a24e88",
+    "pretrain_validation.jsonl": "07865d11daf21f9b13b6ccf386fea79bb42c80304ec2272def69de55123688bf",
+    "routing_test.jsonl": "20d3b8cb1a4f4c3e7b1489588ea8ebbd9524924b75e51d44ca759817029f052e",
+    "routing_train.jsonl": "9abd04eb3fc6477357962379b4093759f94599298bbff7c97f460a1f9a895e70",
+    "routing_validation.jsonl": "efd69fa868ba35f83591264a461c6018f7d092343183f1321d4bd95daa0e7277"
+  }
+}

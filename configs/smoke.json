@@ -1,0 +1,24 @@
+{
+  "base_seed": 2026,
+  "seeds": [13],
+  "vocab_size": 384,
+  "context": 48,
+  "width": 32,
+  "layers": 1,
+  "heads": 4,
+  "batch_size": 8,
+  "pretrain_steps": 4,
+  "pretrain_lr": 0.001,
+  "pretrain_eval_every": 2,
+  "sft_steps": 4,
+  "sft_lr": 0.002,
+  "sft_eval_every": 2,
+  "validation_batches": 1,
+  "noise_fraction": 0.25,
+  "threads": 2,
+  "arms": [
+    {"name": "full_clean", "rank": 0, "data": "clean", "pretrained": true},
+    {"name": "lora8_clean", "rank": 8, "data": "clean", "pretrained": true},
+    {"name": "lora8_noise", "rank": 8, "data": "noise", "pretrained": true}
+  ]
+}
